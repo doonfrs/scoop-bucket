@@ -1,12 +1,12 @@
 {
-    "version": "1.1.70",
+    "version": "1.1.73",
     "description": "Manage all your messaging platforms in one place.",
     "homepage": "https://onemessengerhub.com",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/doonfrs/all-in-one-messenger-hub-releases/releases/download/v1.1.70/AllInOneMessengerHub-1.1.70-win-x64.zip",
-            "hash": "cb93a688f5ca4c320d33a80d783c7bbdbc58a6d46319c50a7719aaf32ca497c0"
+            "url": "https://github.com/doonfrs/all-in-one-messenger-hub-releases/releases/download/v1.1.73/AllInOneMessengerHub-1.1.73-win-x64.zip",
+            "hash": "44aef7a3596fb3f8972ddd74d466f4d3f6cc73a61a1cf744ff812bee107b27d1"
         }
     },
     "bin": "all_in_one_messenger_hub.exe",
